@@ -1,0 +1,131 @@
+#container-webpage{
+    display: grid;
+    grid-template-columns: 7% 1fr 60%;
+    grid-template-rows: 12% 1fr;
+    height: 100vh;
+    width: 100vw;
+    row-gap: 30px;
+}
+
+#container-webpage .logo{
+    width: 90px;
+    height: 30px;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    justify-self: start;
+}
+#horizontal-line{
+    grid-column: 1 / span 3;;
+    grid-row: 1;
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(128, 128, 128, 0.471);
+    margin-top: 0px;
+    align-self: end;
+
+}
+#container-webpage .container-form {
+    grid-column: 2;
+    grid-row : 2 ;
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+}
+body{
+    color: rgba(255, 255, 255, 0.72);
+    font-family: arial;
+    font-size: 14px;
+}
+.container-form .headings-form {
+    font-weight: normal;
+    margin: 0px;
+    padding: 0px;
+}
+.form-grid{
+    display: grid;
+    grid-template-columns: 20% 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+    row-gap: 50px;
+
+}
+.form-grid input[type="text"]{
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    align-self:center;
+    width:100% ;
+    color:white;
+}
+.form-grid #as_q{
+    grid-column: 2;
+    grid-row: 1;
+
+}
+.form-grid label[for="as_q"]{
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center; 
+}
+.form-grid #as_epq{
+    grid-column: 2;
+    grid-row: 2;
+}
+.form-grid label[for="as_epq"]{
+    grid-column: 1;
+    grid-row: 2;
+    align-self: center;
+}
+.form-grid #as_oq{
+    grid-column: 2;
+    grid-row: 3;
+}
+.form-grid label[for="as_oq"]{
+    grid-column: 1;
+    grid-row: 3;
+    align-self: center;
+}
+.form-grid #as_eq{
+    grid-column: 2;
+    grid-row: 4;
+}
+.form-grid label[for="as_eq"]{
+    grid-column: 1;
+    grid-row: 4;
+    align-self: center; 
+}
+.form-grid .submit-button{
+    grid-column: 2;
+    grid-row: 5;
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    background-color: #4285F4;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    justify-self: end;
+
+}
+#container-webpage .links{
+    grid-column: 3;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    justify-self: end;
+    margin-right: 20px;
+}
+#container-webpage .links .link{
+    text-decoration: none;
+    color: #99c3ff;
+    font-size: 14px;
+}
+
+
